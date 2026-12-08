@@ -85,6 +85,7 @@
   const EN = {
     'NekoType · 全平台通用文本处理工具': 'NekoType · A cross-platform text processing tool',
     '原理': 'How it works',
+  '宣传片': 'Promo film',
     '试一试': 'Try it',
     '特性': 'Features',
     '更多': 'More',
